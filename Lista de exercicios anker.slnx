@@ -1,0 +1,41 @@
+<Solution>
+  <Folder Name="/AED II - 00.ListaExercícios/">
+    <Project Path="ConsoleApp1/exercicio_01.csproj" Id="305977d6-849d-4b15-937b-8ffe55fc4489" />
+    <Project Path="exercicio_02/exercicio_02.csproj" Id="3deb51d6-d1ad-410b-94ab-e4cfca9d3fa7" />
+    <Project Path="exercicio_03/exercicio_03.csproj" Id="98f6d6ba-e952-4e99-bd89-144c67f5b4ac" />
+    <Project Path="exercicio_04/exercicio_04.csproj" Id="45a0b6ce-e23a-4573-8f4e-5c7e3da74fc3" />
+    <Project Path="exercicio_05/exercicio_05.csproj" Id="ad1ab873-9ff9-4aa5-9fef-9222227a157a" />
+    <Project Path="exercicio_06/exercicio_06.csproj" Id="6d21c2ab-d8da-4e6f-a039-93edc77f3b5e" />
+    <Project Path="exercicio_07/exercicio_07.csproj" Id="d245f859-ea4f-432b-b1cb-6899b19bfe89" />
+    <Project Path="exercicio_08/exercicio_08.csproj" Id="a661a715-e55e-4428-bb64-d7fe99a44ea2" />
+    <Project Path="exercicio_09/exercicio_09.csproj" Id="714457f4-d4a8-42f0-a852-977ad59f98b8" />
+    <Project Path="exercicio_10/exercicio_10.csproj" Id="ec07ec3b-3305-43f2-a6b1-5906aff44d8f" />
+    <Project Path="exercicio_11/exercicio_11.csproj" Id="5bbf12ff-6128-417a-be97-30c8ca25c23a" />
+    <Project Path="exercicio_19/exercicio_19.csproj" Id="21aba4ac-4971-4e10-89f0-05b62484abe7" />
+    <Project Path="exercicio_20/exercicio_20.csproj" Id="11f9e613-4985-44ec-80ba-77476f130082" />
+    <Project Path="exercicio_21/exercicio_21.csproj" Id="e0bb517f-7ec9-4bfa-ac7d-0a0534183aab" />
+    <Project Path="exercicio_22/exercicio_22.csproj" Id="696d621e-60ca-44ed-8ee7-a28aa12a707d" />
+    <Project Path="exercicio_23/exercicio_23.csproj" Id="26125d5c-6b71-4313-b9ae-be00cc12cca4" />
+  </Folder>
+  <Folder Name="/AED II - ExercícioDiagnóstico/">
+    <Project Path="AED II - ExercícioDiagnóstico/exercicio_02/exercicio_02.csproj" Id="d297b558-d60c-44fc-b9eb-3e02c71d7941" />
+    <Project Path="exercicio_01/exercicio_01.csproj" Id="475ec582-537a-485a-8b53-10a32e9b407c" />
+  </Folder>
+  <Folder Name="/AED II - Lista de exercícios/" />
+  <Folder Name="/AED II - Lista de exercícios/Nivel_Dificil/">
+    <Project Path="AED II - Lista de exercícios/Nivel_Dificil/exercicio_01/exercicio_01.csproj" Id="96f46eef-b001-4be8-a6ca-9728527e3f61" />
+    <Project Path="AED II - Lista de exercícios/Nivel_Dificil/exercicio_02/exercicio_02.csproj" Id="8b2f36fe-92a3-4a02-9975-0ad7f9f1e5e6" />
+  </Folder>
+  <Folder Name="/AED II - Lista de exercícios/Nivel_Facil/">
+    <Project Path="AED II - Lista de exercícios/exercicio_01/exercicio_01.csproj" Id="af8ae73f-ac7f-4073-8308-9024385d8fce" />
+    <Project Path="AED II - Lista de exercícios/exercicio_02/exercicio_02.csproj" Id="45f550cb-7d0f-4675-8a6c-3b107a51bdba" />
+    <Project Path="AED II - Lista de exercícios/Nivel_Facil/exercicio_03/exercicio_03.csproj" Id="c2ba7bf0-020b-4629-916b-6d315cf3d806" />
+    <Project Path="ConsoleApp2/exercicio_04.csproj" Id="6f42bb11-6e6b-4332-9756-fae34f5a68a3" />
+  </Folder>
+  <Folder Name="/AED II - Lista de exercícios/Nivel_Medio/">
+    <Project Path="AED II - Lista de exercícios/Nivel_Medio/exercicio_02/exercicio_01.csproj" Id="d8995cf7-d59f-4f71-9eeb-f261a9bbae6b" />
+    <Project Path="AED II - Lista de exercícios/Nivel_Medio/exercicio_020/exercicio_02.csproj" Id="269f9923-a734-49b7-aeb0-02c37d77de4e" />
+    <Project Path="AED II - Lista de exercícios/Nivel_Medio/exercicio_03/exercicio_03.csproj" Id="f4d7504a-1a3c-4b12-9946-a69cc526d6f1" />
+    <Project Path="AED II - Lista de exercícios/Nivel_Medio/exercicio_04/exercicio_04.csproj" Id="d9cdacc1-f7eb-49fb-b828-d1b84cefa163" />
+  </Folder>
+</Solution>
